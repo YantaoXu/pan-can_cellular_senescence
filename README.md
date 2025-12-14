@@ -1,4 +1,4 @@
-# Pan-cancer cellular senescence analysis
+# Multi-omic analysis for pro-senescence and senolytic sequential cancer therapy
 
 This repository contains R scripts for a pan-cancer analysis of cellular senescence, including:
 - Calculation of cellular senescence scores
